@@ -295,8 +295,16 @@ export const Home = () => {
             <div className="home_stats">
               {stats.map((stat, i) => (
                 <Reveal key={stat.key} delay={0.08 * i} className="home_stat">
-                  <p className="home_stat_value">
-                    <CountUp to={stat.value} suffix={stat.suffix} />
+                  <p
+                    className={`home_stat_value${
+                      stat.value == null ? " home_stat_value--text" : ""
+                    }`}
+                  >
+                    {stat.value != null ? (
+                      <CountUp to={stat.value} suffix={stat.suffix} />
+                    ) : (
+                      t(`home.stats.${stat.key}Value`)
+                    )}
                   </p>
                   <p className="home_stat_label">
                     {t(`home.stats.${stat.key}`)}

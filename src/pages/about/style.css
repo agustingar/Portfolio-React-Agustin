@@ -170,6 +170,10 @@ html:not([data-theme="light"]) .about_portrait_img--dark,
   line-height: 1;
 }
 
+.about_stat_value--text {
+  font-size: clamp(1.25rem, 2.2vw, 1.7rem);
+}
+
 .about_stat_label {
   margin: 0.4rem 0 0;
   font-size: 0.72rem;

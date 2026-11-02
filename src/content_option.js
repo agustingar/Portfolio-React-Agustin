@@ -118,10 +118,10 @@ const valueKeys = ["speed", "craft", "collab"];
 const testimonialKeys = ["one", "two", "three", "four", "five"];
 
 const stats = [
-  { key: "projects", value: 35, suffix: "+" },
+  { key: "projects", value: 100, suffix: "+" },
   { key: "years", value: 6, suffix: "+" },
-  { key: "clients", value: 25, suffix: "+" },
-  { key: "stack", value: 15, suffix: "+" },
+  { key: "clients", value: 70, suffix: "+" },
+  { key: "offer" },
 ];
 
 const dataportfolio = [
