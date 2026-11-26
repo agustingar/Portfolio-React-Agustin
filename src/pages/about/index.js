@@ -13,7 +13,7 @@ import {
   stats,
   socialprofils,
 } from "../../content_option";
-import AgustinGarciaCV from "../../assets/pdf/AgustinCV2025.pdf";
+import AgustinGarciaCV from "../../assets/pdf/AgustinCV2026.pdf";
 import { CountUp, Magnetic, Reveal, TextReveal } from "../../components/motion";
 import { EASE_OUT } from "../../components/motion/motionConfig";
 import { useTranslation } from "../../i18n/LanguageContext";
@@ -78,7 +78,7 @@ export const About = () => {
                     <Magnetic>
                       <a
                         href={AgustinGarciaCV}
-                        download="Agustin_Garcia_Llorca_CV.pdf"
+                        download="Agustin_Garcia_Llorca_CV-2026.pdf"
                         className="ac_btn btn"
                       >
                         {t("about.download")}

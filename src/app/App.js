@@ -8,6 +8,7 @@ import withRouter from "../hooks/withRouter";
 import AppRoutes from "./routes";
 import Headermain from "../header";
 import { SoftCursor } from "../components/motion";
+import { trackPage } from "../analytics/track";
 import "./App.css";
 
 function _ScrollToTop(props) {
@@ -19,13 +20,30 @@ function _ScrollToTop(props) {
 }
 const ScrollToTop = withRouter(_ScrollToTop);
 
+function SiteFrame() {
+  const { pathname } = useLocation();
+  const admin = pathname.startsWith("/tino");
+
+  useEffect(() => {
+    trackPage(pathname);
+  }, [pathname]);
+
+  if (admin) return <AppRoutes />;
+
+  return (
+    <>
+      <SoftCursor />
+      <Headermain />
+      <AppRoutes />
+    </>
+  );
+}
+
 export default function App() {
   return (
     <Router basename={process.env.PUBLIC_URL}>
       <ScrollToTop>
-        <SoftCursor />
-        <Headermain />
-        <AppRoutes />
+        <SiteFrame />
       </ScrollToTop>
     </Router>
   );
