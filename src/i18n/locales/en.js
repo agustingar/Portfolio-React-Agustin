@@ -276,6 +276,8 @@ const en = {
         "React Native app for cheap gas stations: Ministry prices, Google routes, navigation, and CarPlay (AG Marketing).",
       tapiter:
         "Vite corporate site for a textiles manufacturer (upholstery, contract, fashion): brand, UX, and modern frontend.",
+      fotografosdeboda:
+        "Wordpress directory for the FdB collective: wedding photographer search, awards, and 400+ certified professionals.",
     },
     items: {
       partfri: "PartFri (iOS/Android App · AG Marketing)",
@@ -302,6 +304,7 @@ const en = {
       valy: "Valy Cosmetics (Wordpress)",
       v3nture: "V3B / V3nture Builders (Custom plugin)",
       boconni: "Boconni (Wordpress)",
+      fotografosdeboda: "Wedding Photographers (Wordpress · Directory)",
     },
   },
   services: {

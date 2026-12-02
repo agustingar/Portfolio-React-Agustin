@@ -277,6 +277,8 @@ const es = {
         "App React Native de gasolineras baratas: precios Ministerio, rutas Google, navegación y CarPlay (AG Marketing).",
       tapiter:
         "Web corporativa Vite para fabricante de tejidos (tapicería, contract y moda): marca, UX y frontend moderno.",
+      fotografosdeboda:
+        "Directorio Wordpress del colectivo FdB: buscador de fotógrafos de boda, premios y más de 400 profesionales certificados.",
     },
     items: {
       partfri: "PartFri (App iOS/Android · AG Marketing)",
@@ -303,6 +305,7 @@ const es = {
       valy: "Valy Cosmetics (Wordpress)",
       v3nture: "V3B / V3nture Builders (Plugin custom)",
       boconni: "Boconni (Wordpress)",
+      fotografosdeboda: "Fotógrafos de Boda (Wordpress · Directorio)",
     },
   },
   services: {

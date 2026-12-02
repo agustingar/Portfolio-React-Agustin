@@ -24,6 +24,7 @@ import spotifyImg from "../src/assets/images/portfolio/spotify.jpg";
 import calculatorImg from "../src/assets/images/portfolio/calculator.jpg";
 import tapiterImg from "../src/assets/images/portfolio/tapiter.jpg";
 import lowgasImg from "../src/assets/images/portfolio/lowgas.jpg";
+import fotografosdebodaImg from "../src/assets/images/portfolio/fotografosdeboda.jpg";
 
 const logotext = "AGUSTÍN GARCÍA";
 
@@ -152,6 +153,13 @@ const dataportfolio = [
     link: "https://tapiter.es",
     tags: ["Vite", "Frontend", "UX", "Marca"],
     category: "code",
+  },
+  {
+    key: "fotografosdeboda",
+    img: fotografosdebodaImg,
+    link: "https://fotografos-de-boda.net/",
+    tags: ["Wordpress", "Directorio", "Buscador"],
+    category: "web",
   },
   {
     key: "lechuzas",
